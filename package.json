@@ -1,0 +1,7 @@
+{
+  "name": "com.xlebff.dialogue",
+  "version": "1.0.0",
+  "displayName": "Dialogue System",
+  "description": "Simple Dialogues.",
+  "unity": "2022.3"
+}
